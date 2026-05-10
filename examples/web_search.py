@@ -1,21 +1,15 @@
 """Example: an agent that can browse the web via DuckDuckGo.
 
-Run from the project root with the venv active:
+Run with the venv active (after `pip install -e .`):
 
     python examples/web_search.py
 """
 
 from __future__ import annotations
 
-import sys
-from pathlib import Path
+from agno.tools.duckduckgo import DuckDuckGoTools
 
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "src"))
-
-from agno.tools.duckduckgo import DuckDuckGoTools  # noqa: E402
-
-from agent_project.agent import build_agent  # noqa: E402
+from agent_project.agent import build_agent
 
 
 def main() -> None:
